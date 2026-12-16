@@ -1,0 +1,15 @@
+name = input("Enter the Student Name:")
+Roll = int(input("Enter the Roll Number:"))
+age = int(input("Enter the Age:"))
+Gender = input("Enter the Gender:")
+Percentage = float(input("Enter the Percentage:")) 
+Grade = input("Enter the Grade:")
+
+print("-------STUDENT DETAILS--------")
+print(f"Student Name: {name}")
+print(f"Roll Number: {Roll}")
+print(f"Age: {age}")
+print(f"Gender: {Gender}")
+print(f"Percentage: {Percentage}")
+print(f"Grade: {Grade}")
+
