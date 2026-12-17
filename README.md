@@ -4,33 +4,40 @@ A daily log of technical problem-solving and Data Structures & Algorithms (DSA) 
 
 ## Structure
 
-Solutions are organized into daily folders using the `DD.MM.YYYY` format:
+Solutions are organized into `Daily Coding Practice` and `Daily Tasks`, grouped by date in `DD.MM.YYYY` format:
 
 ```text
-DSA-Problem-Solving/
-├── 15.12.2026/
-│   ├── Average.py
-│   ├── Denomination.py
-│   ├── Interest.py
-│   ├── Salary.py
-│   └── Students.py
-├── 16.12.2026/
-│   ├── factorial.py
-│   ├── fibonacci.py
-│   ├── greatest.py
-│   └── sum.py
+DSA-Problem-Solving--Python/
+├── Daily Coding Practice/
+│   ├── 16.12.2026/
+│   │   ├── ascii.py
+│   │   ├── factorial.py
+│   │   ├── fibonacci.py
+│   │   ├── greatest.py
+│   │   └── sum.py
+│   └── 17.12.2026/
+│       ├── Array.py
+│       └── ElementArray.py
+├── Daily Tasks/
+│   └── 15.12.2026/
+│       ├── Average.py
+│       ├── Denomination.py
+│       ├── Interest.py
+│       ├── Salary.py
+│       └── Students.py
 └── README.md
 ```
 
 ## Daily Log
 
-| Date | Problems Solved |
-| --- | --- |
-| [15.12.2026](./15.12.2026) | `Average.py`, `Denomination.py`, `Interest.py`, `Salary.py`, `Students.py` |
-| [16.12.2026](./16.12.2026) | `factorial.py`, `fibonacci.py`, `greatest.py`, `sum.py` |
+| Date | Category | Problems Solved |
+| --- | --- | --- |
+| [15.12.2026](./Daily%20Tasks/15.12.2026) | Daily Tasks | `Average.py`, `Denomination.py`, `Interest.py`, `Salary.py`, `Students.py` |
+| [16.12.2026](./Daily%20Coding%20Practice/16.12.2026) | Daily Coding Practice | `ascii.py`, `factorial.py`, `fibonacci.py`, `greatest.py`, `sum.py` |
+| [17.12.2026](./Daily%20Coding%20Practice/17.12.2026) | Daily Coding Practice | `Array.py`, `ElementArray.py` |
 
 ## Running a Solution
 
 ```bash
-python 16.12.2026/fibonacci.py
+python "Daily Coding Practice/16.12.2026/fibonacci.py"
 ```
