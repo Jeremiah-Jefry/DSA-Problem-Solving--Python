@@ -15,9 +15,15 @@ DSA-Problem-Solving--Python/
 │   │   ├── fibonacci.py
 │   │   ├── greatest.py
 │   │   └── sum.py
-│   └── 17.12.2026/
-│       ├── Array.py
-│       └── ElementArray.py
+│   ├── 17.12.2026/
+│   │   ├── Array.py
+│   │   └── ElementArray.py
+│   └── 30.12.2026/
+│       ├── AtmWithdrawal.py
+│       ├── Exception.py
+│       ├── MarkValidation.py
+│       ├── OnlineShopping.py
+│       └── SimpleLogin.py
 ├── Daily Tasks/
 │   └── 15.12.2026/
 │       ├── Average.py
@@ -25,6 +31,8 @@ DSA-Problem-Solving--Python/
 │       ├── Interest.py
 │       ├── Salary.py
 │       └── Students.py
+├── Notes/
+│   └── Technical Training (30.12.2026).txt
 └── README.md
 ```
 
@@ -35,6 +43,7 @@ DSA-Problem-Solving--Python/
 | [15.12.2026](./Daily%20Tasks/15.12.2026) | Daily Tasks | `Average.py`, `Denomination.py`, `Interest.py`, `Salary.py`, `Students.py` |
 | [16.12.2026](./Daily%20Coding%20Practice/16.12.2026) | Daily Coding Practice | `ascii.py`, `factorial.py`, `fibonacci.py`, `greatest.py`, `sum.py` |
 | [17.12.2026](./Daily%20Coding%20Practice/17.12.2026) | Daily Coding Practice | `Array.py`, `ElementArray.py` |
+| [30.12.2026](./Daily%20Coding%20Practice/30.12.2026) | Daily Coding Practice | `AtmWithdrawal.py`, `Exception.py`, `MarkValidation.py`, `OnlineShopping.py`, `SimpleLogin.py` |
 
 ## Running a Solution
 
