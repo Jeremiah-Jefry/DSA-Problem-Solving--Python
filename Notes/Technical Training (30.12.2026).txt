@@ -1,0 +1,43 @@
+Technical Training (30.12.2026)
+
+Exception handling
+
+runtime error is called exception 
+
+5 keywords
+try
+except
+else
+finally
+raise
+
+
+
+Zero Division Error - a number cannot be divided by zero
+Value Error - Data type allowed but the value is not allowed
+index Error - index past its bound
+Name Error - trying to access a undefined variable 
+Key Error - trying to access a undefined key 
+Attribute Error - 
+Module Error
+Overflow Error
+
+
+
+try block
+the risk code (probably error code) tried
+if try block is used 
+the except or finally should be used 
+
+
+if multiple error should be handled instead of jut except block 
+the error type should also be mentioned 
+
+except valueError
+except ZeroDivisionError
+
+
+"as" keyword is used to print the type of error along with the user defined print statement
+
+the finally block executes no matter the exception or no exception 
+the else block runs when the exception blocks doesn't runs
