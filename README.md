@@ -41,3 +41,11 @@ DSA-Problem-Solving--Python/
 ```bash
 python "Daily Coding Practice/16.12.2026/fibonacci.py"
 ```
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0009-palindrome-number](https://github.com/Jeremiah-Jefry/DSA-Problem-Solving/tree/main/0009-palindrome-number/) | Easy |
+<!---LeetCode Topics End-->
