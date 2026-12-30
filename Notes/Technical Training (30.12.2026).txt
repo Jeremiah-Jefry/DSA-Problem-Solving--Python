@@ -41,3 +41,7 @@ except ZeroDivisionError
 
 the finally block executes no matter the exception or no exception 
 the else block runs when the exception blocks doesn't runs
+
+
+
+customised exceptions 		
